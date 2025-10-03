@@ -1,0 +1,94 @@
+h1{
+    text-align: center;
+    color: green;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+button:hover{
+    cursor: pointer;
+    color: rgb(128, 0, 0);
+}
+body{
+    border: 2%;
+    border-radius: 2%;
+    border-color: rgb(0, 105, 217);
+    border-style: dashed;
+    background-color: #dbeefe;
+    font-family: 'Verdana', sans-serif;
+    text-align: center;
+}
+.mole{
+    width: 125px;
+    height:125px;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 40px;
+    border-radius: 50%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(222, 255, 207);
+    border: 3px solid rgb(30, 99, 0);
+    transition: all 0.3s ;
+}
+
+.mole-content {
+    font-size: 30px;
+    transition: all 0.3s ;
+}
+
+#game-board{
+    display:flex;       
+    flex-wrap: wrap;
+    max-width: 400px;
+    margin: 20px auto;
+}
+#controls{
+    display:flex;       
+    flex-wrap: wrap;
+    max-width: 400px;
+    margin: 20px auto;
+    justify-content: center;
+}
+.control{
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    background-color: green;
+    color: white;
+}
+.control:active{
+    background-color: darkgreen;
+    transform: scale(0.95);
+}
+
+.mole:active{
+    background-color: rgb(255, 240, 239);
+    transform: scale(0.95);
+}
+p{
+    font-size: 18px;    
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+}
+
+.mole.active{
+    background-color: rgb(255, 207, 234);
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.mole.active .mole-content::before {
+    content: "❤️";
+}
+
+
+#restart-btn{
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    background-color:green;
+    color: white;
+}
